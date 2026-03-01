@@ -17,8 +17,13 @@ ai-agent-toolkit/
 │   ├── task-orchestration.md     # 任务编排工作流
 │   ├── tool-calling.md           # 工具调用工作流
 │   └── multi-agent.md            # 多Agent协作
-├── scripts/          # 实用脚本
 ├── skills/           # Agent 技能模块
+│   ├── code-reviewer.md    # 代码审查专家
+│   ├── tech-writer.md      # 技术文档撰写
+│   ├── git-commit-helper.md # Git提交助手
+│   ├── error-diagnosis.md  # 错误诊断专家
+│   └── project-planner.md  # 项目规划助手
+├── scripts/          # 实用脚本
 └── docs/             # 文档和笔记
 ```
 
@@ -42,6 +47,16 @@ ai-agent-toolkit/
 | [任务编排](./workflows/task-orchestration.md) | 任务分解、并行执行、错误恢复 |
 | [工具调用](./workflows/tool-calling.md) | 工具选择、执行、缓存 |
 | [多Agent协作](./workflows/multi-agent.md) | 专家会诊、层级管理、竞争选择 |
+
+### 🎯 技能模块
+
+| 技能 | 用途 | 触发示例 |
+|------|------|----------|
+| [代码审查专家](./skills/code-reviewer.md) | 专业代码审查 | `审查代码` |
+| [技术文档撰写](./skills/tech-writer.md) | 生成README、API文档 | `写文档` |
+| [Git提交助手](./skills/git-commit-helper.md) | 生成规范commit信息 | `帮我commit` |
+| [错误诊断专家](./skills/error-diagnosis.md) | 分析报错、定位问题 | `诊断错误` |
+| [项目规划助手](./skills/project-planner.md) | 任务分解、制定计划 | `帮我规划项目` |
 
 ## 使用说明
 
